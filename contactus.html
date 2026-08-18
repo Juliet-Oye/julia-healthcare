@@ -1,0 +1,402 @@
+
+<html >
+<head>
+    <style>
+* 
+{
+ margin: 0;
+padding: 0;
+box-sizing: border-box;
+line-height: 1.5; 
+
+}
+
+html
+{
+ scroll-behavior: smooth;
+}
+body {
+            font-family:  'Times New Roman', Times, serif; 
+            overflow-x: hidden;
+            background: var(--primary);
+        }
+:root
+{
+    --bd:#2AA9A0 ;
+    --text:#fff;
+    --primary:#fafaf8;
+    --second:#7B1E3A ;
+    --black:#0a0101;
+    --mute:#111827;
+    --success:#877878;
+}
+
+header{
+background-color:var(--bd);
+font-family: Arial, sans-serif;
+font-size: 14px;
+color:var(--primary);   position: sticky;
+top: 0;
+left: 0;
+left: 0;
+z-index: 1000;
+}
+  
+.head1
+{
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #524e4e42;
+  
+}
+.number{
+  margin-left:200px;
+  padding: 8px;
+  border-left: 1px solid  #524e4e42;
+  border-right: 1px solid  #524e4e42;
+}
+.email a{
+    text-decoration: none;
+    margin-left: 3px;
+    color: var(--primary);
+}
+.email{ padding: 8px;
+    border-right: 1px solid #524e4e42;}
+
+.logo1
+{margin-left: 550px;
+padding: 6px;
+border-left: 1px solid #524e4e42;
+  border-right: 1px solid  #524e4e42;}
+
+.logo2,
+.logo3
+{
+padding: 6px;
+border-right: 1px solid #524e4e42;
+}
+.logo2 img,
+.logo3 img{
+    margin-left: 3px;
+}
+.head2
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 18px;
+    box-shadow:1px solid #333;
+
+}
+.head2 img
+{
+    transform: translateX(-18px);
+
+}
+.navbar
+{
+    transform: translateX(-30px);
+}
+.navbar a
+{
+    text-decoration: none;
+    margin: 30px;
+    color: var(--primary);
+    transition: 1s;
+}
+.navbar a:hover
+{
+    color:var(--bd);
+    background: var(--primary);
+    padding: 10px 30px;
+    border-radius: 25px;
+}
+
+         .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+
+        .form-row.full {
+            grid-template-columns: 1fr;
+        }
+
+        .form-group {
+            position: relative;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 2px solid #e5e7eb;
+            border-radius: 10px;
+            font-size: 14px;
+            font-family: 'Inter', sans-serif;
+            color: var(--mute);
+            transition: all 0.3s;
+            background: var(--light-gray);
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: var(--bd);
+            background: white;
+            box-shadow: 0 0 0 4px rgba(42,169,160,0.1);
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: var(--second);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 110px;
+        }
+
+        .btn-submit {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 40px;
+            background: var(--second);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-top: 8px;
+        }
+
+        .btn-submit:hover {
+            background: var(--second-light);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(123,30,58,0.3);
+        }
+        .span
+        {
+            width: 300px;
+            height: 200px;
+          align-items: center;
+          background: var(--second);
+          color: var(--primary);
+         margin-left: 300px;
+         transform: translateY(300px);
+         position: relative;
+         
+         
+        }
+    .contactform
+    {
+    width: 70vw;
+    margin-left: 380px;
+    height: 60vh;
+    padding-left:400px ;
+    padding-right: 50px;
+    border: 1px solid var(--success);
+    padding-top: 50px;
+    padding-bottom: 200px;
+    margin-bottom: 100px;
+    }
+    section{
+        display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    
+footer
+{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    background: var(--second);
+    color: #fafaf8;
+    gap: 100px;
+}
+.foot2
+{
+    transform: translateY(25px);
+}
+.foot2 div
+{
+    width: 170px;
+    height: 7px;
+    background: var(--bd);
+}
+.foot2 a
+{
+    text-decoration: none;
+    color: var(--primary);
+    font-size: 19px;
+}
+.foot3
+{
+    transform: translateY(25px);
+}
+.foot3 div
+{
+    width: 100px;
+    height: 7px;
+    background: var(--bd);
+}
+.foot3 a
+{
+    text-decoration: none;
+    color: var(--primary);
+    font-size: 19px;
+}
+.foot1
+{
+    transform: translateY(35px);
+    color: var(--primary);
+    font-size: 19px;
+}
+.foot4
+{
+    transform: translateY(25px);
+    color: var(--primary);
+   
+}
+
+        
+
+    </style>
+   
+</head>
+<body>
+
+<header>
+<div  class="head1">
+<div class="empty1"></div>
+<div class="number">📞 Phone: 2347061969345</div>
+<div class="email"><a href="mailto">✉️ Email: juli4u2017@gmail.com</a></div>
+<div class="empty2"></div>
+<div class="logo1"><img src="Screenshot 2026-08-08 022028.png" width="24px" height="20px"></div>
+<div class="logo2"><img src="Screenshot 2026-08-08 022101.png"width="24px" height="20px"></div>
+<div class="logo3"><img src="Screenshot 2026-08-08 022132.png" width="24px" height="20px"></div>
+<div class="empty3"></div>
+
+</div>
+
+<div class="head2">
+ <div logo><img src="Screenshot 2026-08-08 021858.png" width="150px" height="40px"></div>   
+
+
+<div class="navbar">
+    <a href="hospitalwebsite.html">HOME</a>
+    <a href="aboutus.html">ABOUT</a>
+    <a href="service.html">SERVICE</a>
+    <a href="faq.html">FAQ</a>
+    <a href="#LOGIN">LOGIN</a>
+    <a href="contactus.html">CONTACT</a>
+</div>
+</div>
+
+   </header>
+
+    <section>
+        <div class="span">
+           <h1>Contact Us</h1> 
+<p>Me Cure House, Debo Industries </p>
+<p>Compound, Apapa - Oshodi</p>
+ <p>Expressway (near NAFDAC)</p>
+
+<h2>Your Feedback is valuable for uss</h2>
+        </div>
+   <form class="contactform">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" placeholder="First Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Last Name" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                    </div>
+                    <div class="form-row full">
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                    </div>
+                    <div class="form-row full">
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" required></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Submit</button>
+                </form> 
+                </section>
+
+
+                <footer>
+    <div class="foot1">
+        <img src="Screenshot 2026-08-08 021858.png" width="70px" height="34px">
+        <p>The leading diagnostic center </p>
+       <p>in Nigeria since 2026. </p>
+        <p>RC Number: RC 00000 </p>
+        <p>ISO 9001 & ISO 0000 Accredited </p>
+    </div>
+
+    <div class="foot2">
+        <h1>Quick Links</h1>
+        <div></div>
+        <p><a href="#">About us</a></p>
+       <p> <a href="#">service</a></p>
+       <p><a href="#">pricing</a></p>
+       <p><a href="#">contact us</a></p>
+        <p><a href="#">FAQ</a></p>
+    </div>
+    <div class="foot3">
+        <h1>Centers</h1>
+        <div></div>      
+ <p><a href="#">LAGOS - MAINLAND</a></p>
+ <p><a href="#">LAGOS - LEKKI</a></p>
+ <p><a href="#">EYE CENTER</a></p>
+ <p><a href="#">IBADAN</a></p>
+ <p><a href="#">OSUN</a></p>
+ </div>
+
+    <div class="foot4">
+      <h1>Get Connected</h1>  
+      <div></div>
+      <div>
+        <a href="#"><img src="Screenshot 2026-08-08 022028.png" width="24px" height="24px"></a>
+        <a href="#"><img src="Screenshot 2026-08-08 022101.png" width="24px" height="24px"></a>
+        <a href="#"><img src="Screenshot 2026-08-08 022132.png" width="24px" height="24px"></a>
+      </div>
+      <h3>LAGOS - MAINLAND CENTER</h3>
+      <p>07000000001</p>
+      <p>07000000002</p>
+      <p>07000000003</p>
+      <p>07000000004</p>
+      <h3>LAGOS - LEKKI CENTER></h3>
+      <p>07000000011</p>
+      <p>07000000012</p>
+      <h3>EYE CENTER</h3>
+      <P>07000000001</P>
+      <P>07000000014</P>
+      <h3>IBADAN</h3>
+      <P>07000000015</P>
+      <P>07000000016</P>
+      <h3>OSUN</h3>
+      <P>07000000017</P>
+      <p>07000000018</p>
+      <p>07000000019</p>
+
+    </div>
+</footer>
+</body>
+</html>
