@@ -1,0 +1,680 @@
+
+<html >
+<head>
+    
+    <title>sigma hospital website.online</title>
+
+<style>
+* 
+{
+ margin: 0;
+padding: 0;
+box-sizing: border-box;
+line-height: 1.5; 
+
+}
+
+html
+{
+ scroll-behavior: smooth;
+}
+body {
+font-family:  'Times New Roman', Times, serif; 
+overflow-x: hidden;
+}
+:root
+{
+    --bd:#2AA9A0 ;
+    --text:#fff;
+    --primary:#fafaf8;
+    --second:#7B1E3A ;
+    --black:#0a0101;
+    --mute:#111827;
+    --success:#877878;
+}
+
+header{
+background-color:var(--bd);
+font-family: Arial, sans-serif;
+font-size: 14px;
+color:var(--primary);   position: sticky;
+top: 0;
+left: 0;
+left: 0;
+z-index: 1000;
+}
+  
+.head1
+{
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #524e4e42;
+  
+}
+.number{
+  margin-left:200px;
+  padding: 8px;
+  border-left: 1px solid  #524e4e42;
+  border-right: 1px solid  #524e4e42;
+}
+.email a{
+    text-decoration: none;
+    margin-left: 3px;
+    color: var(--primary);
+}
+.email{ padding: 8px;
+    border-right: 1px solid #524e4e42;}
+
+.logo1
+{margin-left: 550px;
+padding: 6px;
+border-left: 1px solid #524e4e42;
+  border-right: 1px solid  #524e4e42;}
+
+.logo2,
+.logo3
+{
+padding: 6px;
+border-right: 1px solid #524e4e42;
+}
+.logo2 img,
+.logo3 img{
+    margin-left: 3px;
+}
+.head2
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 18px;
+    box-shadow:1px solid #333;
+
+}
+.head2 img
+{
+    transform: translateX(-18px);
+
+}
+.navbar
+{
+    transform: translateX(-30px);
+}
+.navbar a
+{
+    text-decoration: none;
+    margin: 30px;
+    color: var(--primary);
+    transition: 1s;
+}
+.navbar a:hover
+{
+    color:var(--bd);
+    background: var(--primary);
+    padding: 10px 30px;
+    border-radius: 25px;
+}
+section
+{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-image: url(hm\ bg3.jpg);
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center;
+    width: 100vw;
+    height: 80vh;
+    filter: none;
+    background-color: rgba(66, 84, 126, 0.08);
+}
+.section-h1
+{
+    color: var(--primary);
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+.sections
+{
+   
+   gap: 5px;
+   display: grid;
+   grid-template-columns: 3;
+}
+
+.sections div
+{
+
+background:var(--bd);
+padding: 7px;
+width: 300px;
+transition: all 1s;
+}
+sections div:hover{
+     box-shadow: inset -10px -10px 18px var #fff, inset 10px 10px 18px #7B1E3A;
+}
+.sections a{
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+}
+
+
+.service
+{
+ display: flex;
+ justify-content: center;
+ flex-wrap: wrap;
+gap: 23px;
+margin-top: 80px;
+}
+
+.services
+{
+    width: 25%;
+    height: 350px;
+    margin-bottom: 51px;
+    position: relative;
+    
+}
+
+.services img
+{
+    width: 100%;
+    height: 100%;
+}
+
+.overlay
+{
+    height: 0px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    overflow:hidden;
+    position:absolute;
+    text-align: center;
+    color: var(--second);
+    background: linear-gradient(#f7f7f7d2, rgba(0, 255, 255, 0.5));
+   transition: all 1s;
+
+}
+
+.services:hover .overlay
+{
+    height: 100%;
+}
+
+.services p{
+
+    font-size: 19px;
+    color: var(--second);
+}
+
+.services h1{
+    text-align: center;
+}
+.services button
+{
+    padding: 15px;
+    background: white;
+    border-radius: 30px;
+    transform: translateY( 50px);
+    
+}
+.section-two
+{
+    width: 100vw;
+    height: 40vh;
+    background-image: url(hm\ bg4.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    border-radius: 50% 50% 0% 0% /50% 50% 0% 0%;
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+.section-two p
+{
+    font-size: 60px;
+    color: #7B1E3A;
+    font-weight: 600;
+    
+}
+.team
+{
+    background: var(--primary);
+    color: #2AA9A0;
+    
+}
+.team h3
+{
+    text-align: center;
+    transform: translateY(45px);
+    font-size: 40px;
+}
+.team h2{
+    text-align: center;
+    transform: translateY(55px);
+    font-size: 30px;
+
+}
+
+
+@keyframes rotate
+{
+    from{transform: rotate(0deg);}
+    to{transform: rotate(360deg);}
+}
+.other-service button{ 
+     width: 100px;
+    height: 100px;
+    color: var(--primary);
+    background: var(--second);
+     margin-left: 700px;
+    margin-top:30px; 
+     margin-left: 700px;
+    margin-top:30px;  
+    animation-name: rotate;
+    animation-iteration-count: infinite;
+    animation-duration: 3s;
+
+}
+.contact{
+width: 100vw;
+height: 800px;
+background: var(--bd);
+}
+
+.contact-sect
+{
+    display: flex;
+    justify-content: center;
+    margin-top: 90px;
+    margin-left: 250px;
+    margin-right: 250px;
+    margin-bottom: 50px;
+    padding: 70px;
+    background: var(--primary); 
+}
+.contact h1{
+    color: var(--primary);
+    text-align: center;
+    transform: translateY(17px);
+}
+
+.form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+
+.form-row.full {
+            grid-template-columns: 1fr;
+        }
+
+.form-group {
+            position: relative;
+        }
+
+.form-group input,
+.form-group textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 2px solid #e5e7eb;
+            border-radius: 10px;
+            font-size: 14px;
+            font-family: 'Inter', sans-serif;
+            color: var(--mute);
+            transition: all 0.3s;
+            background: var(--light-gray);
+            outline: none;
+        }
+
+.form-group input:focus,
+.form-group textarea:focus {
+            border-color: var(--bd);
+            background: white;
+            box-shadow: 0 0 0 4px rgba(42,169,160,0.1);
+        }
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+            color: #9ca3af;
+        }
+
+.form-group textarea {
+            resize: vertical;
+            min-height: 110px;
+        }
+
+.btn-submit {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 40px;
+            background: var(--second);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-top: 8px;
+        }
+
+.btn-submit:hover {
+            background: var(--second-light);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(123,30,58,0.3);
+        }
+
+
+footer
+{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    background: var(--second);
+    color: #fafaf8;
+    gap: 100px;
+}
+.foot2
+{
+    transform: translateY(25px);
+}
+.foot2 div
+{
+    width: 170px;
+    height: 7px;
+    background: var(--bd);
+}
+.foot2 a
+{
+    text-decoration: none;
+    color: var(--primary);
+    font-size: 19px;
+}
+.foot2 a:hover{color: var(--bd);}
+
+.foot3
+{
+    transform: translateY(25px);
+}
+.foot3 div
+{
+    width: 100px;
+    height: 7px;
+    background: var(--bd);
+}
+.foot3 a
+{
+    text-decoration: none;
+    color: var(--primary);
+    font-size: 19px;
+}
+.foot1
+{
+    transform: translateY(35px);
+    color: var(--primary);
+    font-size: 19px;
+}
+.foot4
+{
+    transform: translateY(25px);
+    color: var(--primary);
+   
+}
+
+
+
+</style>
+</head>
+<body>
+   <header>
+<div  class="head1">
+<div class="empty1"></div>
+<div class="number">📞 Phone: 2347061969345</div>
+<div class="email"><a href="mailto">✉️ Email: juli4u2017@gmail.com</a></div>
+<div class="empty2"></div>
+<div class="logo1"><img src="Screenshot 2026-08-08 022028.png" width="24px" height="20px"></div>
+<div class="logo2"><img src="Screenshot 2026-08-08 022101.png"width="24px" height="20px"></div>
+<div class="logo3"><img src="Screenshot 2026-08-08 022132.png" width="24px" height="20px"></div>
+<div class="empty3"></div>
+
+</div>
+
+<div class="head2">
+ <div logo><img src="Screenshot 2026-08-08 021858.png" width="150px" height="40px"></div>   
+
+
+<div class="navbar">
+    <a href="hospitalwebsite.html">HOME</a>
+    <a href="aboutus.html">ABOUT</a>
+    <a href="service.html">SERVICE</a>
+    <a href="faq.html">FAQ</a>
+    <a href="#LOGIN">LOGIN</a>
+    <a href="contactus.html">CONTACT</a>
+</div>
+</div>
+
+   </header>
+
+   <section>
+    <div class="section-h1">
+        <h1>WHAT MAKES US </h1>
+        <h1>BETTER, MAKES YOU</h1>
+        <h1>BETTER</h1>
+    </div>
+    <div class="sections">
+        <div class="one"><a href="#">Schedule Appiontment</a></div>
+        <div class="one"><a href="#">Find Doctors</a></div>
+        <div class="one"><a href="#">Find Location</a></div>
+    </div>
+   </section>
+
+<div class="team">
+<h3>SERVICES</h3>
+<h2>Some writeup about the services we offer</h2>
+
+   <div class="service">
+
+    <div class="services">
+        <img src="service5.jpg" alt="">
+        <h1>pharmaceutical</h1>
+         <div class="overlay">
+        <p>Our manufacturing network is continuously </p>
+        <p>>optimized so that our customers can have </p>
+        <p>full confidence in our supply chain. This is enabled </p>
+        <p>by high-volume, technologically-advanced distribution facilities. </p>
+        <p>We continually review our capabilities and capacity...</p>
+       <button class="know"><a href="services.html">know More</a></button>
+        </div>
+    </div>
+
+    <div class="services">
+        <img src="service6.jpg" alt="">
+        <h1>Diagnostics</h1>
+        <div class="overlay">
+        <p>Medical Imaging is the technique used in the </p>
+        <p>creation of visual representations of the interior </p>
+        <p>>of a body for the purpose of medical diagnosis </p>
+        <p>and analysis. It is used to reveal internal </p>
+        <p>structures hidden underneath skin and bones...</p>
+        <button class="know"><a href="services.html">know More</a></button>
+        </div>
+    </div>
+
+    <div class="services">
+        <img src="service2.jpg" alt="">
+        <h1>Eye center</h1>
+         <div class="overlay">
+        <p>Me Cure Eye Center, is dedicated to helping its </p>
+        <p>clients by improving and maintaining their vision </p>
+       <p>through the cutting-edge diagnostic and surgical </p>
+        <p>techniquesfor all vision impairments and</p>
+        <p>abnormalities...</p>
+       <button class="know"><a href="services.html">know More</a></button>
+        </div>
+    </div>
+    
+    <div class="services">
+        <img src="service4.jpg" alt="">
+        <h1>Denter Care</h1>
+         <div class="overlay">
+        <p>Me Cure offers a wide variety of dental procedures </p>
+        <p>to help you love your smile. From cosmetic dentistr </p>
+       <p>(teeth whitening and veneers) to endodontics </p>
+        <p>(root canals and implants), we will take care of all of </p>
+        <p> your oral healthcare needs...</p>
+        <button class="know"><a href="services.html">know More</a></button>
+        </div>
+    </div>
+
+    <div class="services">
+        <img src="service1.jpg" alt="">
+        <h1>psychiatric Care</h1>
+         <div class="overlay">
+        <p>WeCare Health Check-up Plan covers 9 LIFESTYLE DISEASES <p>
+       <p>including 53 medical investigations that are performed to </p>
+        <p>detect these lifestyle diseases. Book WeCare and get </p>
+        <p>FREE high quality health supplements and other </p>
+        <p>freebies...</p>
+        <button class="know"><a href="services.html">know More</a></button>
+        </div>
+    </div>
+
+     <div class="services">
+        <img src="service3.jpg" alt="">
+        <h1>OUR CLINIC</h1>
+         <div class="overlay">
+        <p>WeCare Health Check-up Plan covers 9 LIFESTYLE DISEASES <p>
+       <p>including 53 medical investigations that are performed to </p>
+        <p>detect these lifestyle diseases. Book WeCare and get </p>
+        <p>FREE high quality health supplements and other </p>
+        <p>freebies...</p>
+        <button class="know"><a href="services.html">know More</a></button>
+        </div>
+    </div>
+ 
+</div>
+  
+<div class="other-service">
+    <a href="service.html"><button>OTHER SERVICES</button></a>
+</div>
+
+<div class="section-two">
+<p>The Best Solutions For<p>  
+<p>Your Medical Needs</p>
+</div>
+
+</div>
+
+<div class="contact">
+<h1>contact us</h1> 
+    <div class="contact-sect">
+      <div class="sect1"><img src="contact.jpg
+        " width="410px" height="500px"></div> 
+    
+    
+<form id="contactForm">
+<div class="form-row">
+        <div class="form-group">
+        <input type="text" placeholder="First Name" required>
+        </div>
+        <div class="form-group">
+        <input type="text" placeholder="Last Name" required>
+        </div>
+        </div>
+        <div class="form-row">
+        <div class="form-group">
+        <input type="email" placeholder="Email Address" required>
+        </div>
+        <div class="form-group">
+        <input type="tel" placeholder="Phone Number" required>
+        </div>
+        </div>
+        <div class="form-row full">
+        <div class="form-group">
+        <input type="text" placeholder="Subject" required>
+    </div>
+    </div>
+    <div class="form-row full">
+    <div class="form-group">
+    <textarea placeholder="Your Message" required></textarea>
+    </div>
+    </div>
+    <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Submit</button>
+                </form> 
+                </div>
+      
+            </div>
+
+
+</div>  
+<footer>
+    <div class="foot1">
+        <img src="Screenshot 2026-08-08 021858.png" width="70px" height="34px">
+        <p>The leading diagnostic center </p>
+       <p>in Nigeria since 2026. </p>
+        <p>RC Number: RC 00000 </p>
+        <p>ISO 9001 & ISO 0000 Accredited </p>
+    </div>
+
+    <div class="foot2">
+        <h1>Quick Links</h1>
+        <div></div>
+        <p><a href="#">About us</a></p>
+       <p> <a href="services.html">service</a></p>
+       <p><a href="#">pricing</a></p>
+       <p><a href="#">contact us</a></p>
+        <p><a href="faq.html">FAQ</a></p>
+    </div>
+    <div class="foot3">
+        <h1>Centers</h1>
+        <div></div>      
+ <p><a href="#">LAGOS - MAINLAND</a></p>
+ <p><a href="#">LAGOS - LEKKI</a></p>
+ <p><a href="#">EYE CENTER</a></p>
+ <p><a href="#">IBADAN</a></p>
+ <p><a href="#">OSUN</a></p>
+ </div>
+
+    <div class="foot4">
+      <h1>Get Connected</h1>  
+      <div></div>
+      <div>
+        <a href="#"><img src="Screenshot 2026-08-08 022028.png" width="24px" height="24px"></a>
+        <a href="#"><img src="Screenshot 2026-08-08 022101.png" width="24px" height="24px"></a>
+        <a href="#"><img src="Screenshot 2026-08-08 022132.png" width="24px" height="24px"></a>
+      </div>
+      <h3>LAGOS - MAINLAND CENTER</h3>
+      <p>07000000001</p>
+      <p>07000000002</p>
+      <p>07000000003</p>
+      <p>07000000004</p>
+      <h3>LAGOS - LEKKI CENTER></h3>
+      <p>07000000011</p>
+      <p>07000000012</p>
+      <h3>EYE CENTER</h3>
+      <P>07000000001</P>
+      <P>07000000014</P>
+      <h3>IBADAN</h3>
+      <P>07000000015</P>
+      <P>07000000016</P>
+      <h3>OSUN</h3>
+      <P>07000000017</P>
+      <p>07000000018</p>
+      <p>07000000019</p>
+
+    </div>
+</footer>
+    
+   
+
+
+</body>
+</html>
